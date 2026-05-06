@@ -13,7 +13,7 @@ namespace ComplexNumberApp
             Imaginary = imaginary;
         }
 
-        public ComplexNumber Add(ComplexNumber other)
+        public ComplexNumber Add(ComplexNumber other)  
         {
             return new ComplexNumber(Real + other.Real, Imaginary + other.Imaginary);
         }
